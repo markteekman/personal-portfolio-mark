@@ -11,24 +11,25 @@ import ProjectCard from './ProjectCard.astro';
   </div>
   <div class="container">
     <div class="space-content animate">
-      <h2>Projects I do as a hobby</h2>
+      <h2>
+        <span lang="en">Projects I do as a hobby</span>
+      </h2>
       <p>
         In mijn vrije tijd werk ik graag aan toegankelijke Open Source projecten
-        gemaakt met Astro.js en Vue.js en doe ik af en toe een challenge op
-        Frontend Mentor om mijn skills verder aan te scherpen.
+        gemaakt met Astro. Binnen deze community heb ik onder de naam Incluud
+        een aantal Accessible Astro projecten draaien (waaronder componenten,
+        een starter thema en een dashboard) met redelijk wat aanspraak op GitHub
+        en binnen de Astro community
       </p>
       <p>
         Zo heb ik onder andere voor Astro een toegankelijk starter thema
         gebouwd, een NPM package met toegankelijke .astro componenten en een
         Accessible Astro Dashboard die ik heb gemaakt tijdens de Astro Hackathon
-        in april 2022. Hetzelfde idee ben ik nu aan het doen voor Vue.js.
+        in april 2022.
       </p>
       <p>
-        De challenges die ik doe op Frontend Mentor hebben altijd een leer- en
-        een funaspect erin zitten. Ik probeer toffe visuele dingen, of onderzoek
-        nieuwe tools en technieken (state management met Pinia voor Vue,
-        TypeScript of een project in React) om op die manier mijn skills in het
-        vak te verbeteren.
+        Af en toe doe ik projecten op Frontend Mentor om nieuwe technieken te
+        leren en mijn skills te verbeteren.
       </p>
       <p>
         <a
@@ -47,6 +48,12 @@ import ProjectCard from './ProjectCard.astro';
         url="https://accessible-astro.incluud.dev/"
         title="Accessible Astro"
         description="Open Source toegankelijke Astro thema's en componenten."
+        tags={['Astro', 'SCSS', 'WCAG']}
+      />
+      <ProjectCard
+        url="https://incluud.dev/nl/"
+        title="Incluud"
+        description="Iniatief van Peter Padberg en Mark Teekman om toegankelijke Astro projecten te bouwen."
         tags={['Astro', 'SCSS', 'WCAG']}
       />
       <ProjectCard
@@ -73,12 +80,6 @@ import ProjectCard from './ProjectCard.astro';
         description="Demo van een intranet met een Super Mario thema gebouwd met Vue, Pinia en Astro."
         tags={['Astro', 'Vue', 'Pinia', 'WCAG']}
         }
-      />
-      <ProjectCard
-        url="https://incluud.dev/nl/"
-        title="Incluud"
-        description="Samen met Peter Padberg bouwen we aan toegankelijke Astro projecten."
-        tags={['Astro', 'SCSS', 'WCAG']}
       />
     </div>
   </div>

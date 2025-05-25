@@ -11,22 +11,32 @@ import SkillBar from './SkillBar.astro';
   </div>
   <div class="container">
     <div class="space-content animate">
-      <h2>These are my skills</h2>
+      <h2>
+        <span lang="en">These are my skills</span>
+      </h2>
       <p>
-        Senior Front-end Developer en (Design) System enthousiasteling met een
-        zware focus op Web Toegankelijkheid. De basisvaardigheden van het web:
-        HTML, CSS en JavaScript heb ik me eigen gemaakt en onderhoud ik continu.
-        Met deze fundamentele kennis kan ik diverse (JavaScript) frameworks
-        eigen maken. Momenteel werk ik graag met Vue.js en Astro.js. Ik gebruik
-        SCSS of Tailwind CSS voor de opmaak en verdiep mezelf in topics zoals
-        Unit Testing en TypeScript.
+        Senior Front-end Developer met 15 jaar ervaring en een oog voor design.
+        Ik werk graag aan design systems en digitaal toegankelijke oplossingen
+        (WCAG). De basisvaardigheden HTML, CSS en JavaScript heb ik goed onder
+        de knie en blijf ik volgen om scherp te blijven. Nieuwe CSS
+        technologieën zoals @starting-style, view transitions en de Popover API
+        intrigeren me. Deze fundamentele kennis stelt me in staat om met diverse
+        frameworks te werken. Momenteel werk ik graag met Vue 3 en Astro, maar
+        heb ook ervaring met React en Next. Voor CSS gebruik ik vanilla CSS,
+        SCSS en Tailwind.
       </p>
       <p>
-        Alles wat ik doe draait om de Web Content Accessibility Guidelines
-        (WCAG) en het opleveren van websites, applicaties en oplossingen die
-        toegankelijk zijn voor screenreaders en mensen met een visuele,
-        cognitieve-, auditive-, fysieke-, motorische- en/of spraakbeperking.
-        Iedereen moet gebruik kunnen maken van het web.
+        Alles wat ik doe draait rondom de Web Content Accessibility Guidelines
+        (WCAG) en het bouwen van applicaties die niemand buitensluiten.
+        Toegankelijkheid voor mensen met visuele, cognitieve, auditieve,
+        fysieke, motorische en/of spraakbeperkingen staat centraal. Denk aan
+        toetsenbordnavigatie, screen reader ondersteuning en ingezoomde versies.
+        Daarnaast vind ik AI interessant als hulpmiddel om efficiënter te
+        werken, zoals de <a
+          href="https://www.cursor.com/"
+          class="fancy-link"
+          >Cursor IDE</a
+        > met Claude voor refactors, waarbij ik als programmeur de regie houd.
       </p>
     </div>
     <div class="skills animate">
@@ -52,12 +62,17 @@ import SkillBar from './SkillBar.astro';
       />
       <SkillBar
         icon="mdi:rocket-launch"
-        label="Astro.js"
+        label="Astro"
         progress="85"
       />
       <SkillBar
         icon="mdi:vuejs"
-        label="Vue.js"
+        label="Vue"
+        progress="85"
+      />
+      <SkillBar
+        icon="mdi:react"
+        label="React"
         progress="85"
       />
       <SkillBar
@@ -66,19 +81,14 @@ import SkillBar from './SkillBar.astro';
         progress="85"
       />
       <SkillBar
-        icon="mdi:wordpress"
-        label="WordPress (PHP / ACF)"
-        progress="75"
+        icon="mdi:triangle"
+        label="Next"
+        progress="65"
       />
       <SkillBar
-        icon="mdi:react"
-        label="React"
-        progress="60"
-      />
-      <SkillBar
-        icon="mdi:shopping"
-        label="Shopifi (Liquid)"
-        progress="60"
+        icon="mdi:language-typescript"
+        label="TypeScript"
+        progress="65"
       />
     </div>
   </div>

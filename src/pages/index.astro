@@ -1,23 +1,25 @@
 ---
-import DefaultLayout from '../layouts/DefaultLayout.astro'
-import Hero from '../components/Hero.astro'
-import Skills from '../components/Skills.astro'
-import Projects from '../components/Projects.astro'
-import Bio from '../components/Bio.astro'
-import Socials from '../components/Socials.astro'
+import DefaultLayout from '../layouts/DefaultLayout.astro';
+import Hero from '../components/Hero.astro';
+import Skills from '../components/Skills.astro';
+import Projects from '../components/Projects.astro';
+import Bio from '../components/Bio.astro';
+import Socials from '../components/Socials.astro';
 ---
 
 <DefaultLayout title="Portfolio">
   <Hero />
   <div class="container align-center">
     <div class="scroll">
-      <p>Scroll</p>
+      <p>
+        <span lang="en">Scroll</span>
+      </p>
     </div>
   </div>
   <Skills />
   <Projects />
   <Bio />
-  <Socials /> 
+  <Socials />
 </DefaultLayout>
 
 <style lang="scss" is:global>
@@ -88,5 +90,4 @@ import Socials from '../components/Socials.astro'
     height: 400px;
     background-color: rgb(255, 255, 255, 0.2);
   }
-
 </style>

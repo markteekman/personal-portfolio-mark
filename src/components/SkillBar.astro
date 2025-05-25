@@ -1,20 +1,22 @@
 ---
-import Icon from 'astro-icon'
-const {
-  icon = 'mdi:vuejs',
-  label = 'Vue.js',
-  progress = 80
-} = Astro.props
+import Icon from 'astro-icon';
+const { icon = 'mdi:vuejs', label = 'Vue.js', progress = 80 } = Astro.props;
 ---
 
 <div class="skill-bar">
   <div class="skill-bar__label">
-    <Icon name={icon} aria-hidden="true" />
+    <Icon
+      name={icon}
+      aria-hidden="true"
+    />
   </div>
   <div class="skill-bar__progress">
     <span>{label}</span>
     <div class="skill-bar__bar">
-      <div class="skill-bar__bar__fill " style={`width: ${progress}%`}>
+      <div
+        class="skill-bar__bar__fill"
+        style={`width: ${progress}%`}
+      >
         <span class="sr-only">{progress}% van de 100%</span>
       </div>
     </div>
