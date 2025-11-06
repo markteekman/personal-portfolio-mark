@@ -1,5 +1,5 @@
 ---
-import Icon from 'astro-icon';
+import { Icon } from 'astro-icon/components';
 const { icon = 'mdi:vuejs', label = 'Vue.js', progress = 80 } = Astro.props;
 ---
 
@@ -8,6 +8,7 @@ const { icon = 'mdi:vuejs', label = 'Vue.js', progress = 80 } = Astro.props;
     <Icon
       name={icon}
       aria-hidden="true"
+      size="2.5rem"
     />
   </div>
   <div class="skill-bar__progress">
@@ -33,9 +34,6 @@ const { icon = 'mdi:vuejs', label = 'Vue.js', progress = 80 } = Astro.props;
     gap: 0.5rem;
 
     .skill-bar__label [astro-icon] {
-      width: 2rem;
-      height: 2rem;
-      max-width: none;
       color: lightslategrey;
     }
 

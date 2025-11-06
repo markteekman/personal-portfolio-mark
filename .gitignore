@@ -25,3 +25,9 @@ yarn-error.log*
 
 # package lock
 package-lock.json
+
+# astro build files
+.astro
+
+# cursor
+.cursor

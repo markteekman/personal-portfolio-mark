@@ -1,4 +1,5 @@
 ---
+import WebringBadge from "astro-webrings/badge"
 const currentYear = new Date().getFullYear()
 ---
 
@@ -6,6 +7,7 @@ const currentYear = new Date().getFullYear()
   <section class="padding-16">
     <div class="container align-center">
       <p>&copy; 2009 - {currentYear} | Made with ❤️, ☕ and a little 🪄</p>
+      <WebringBadge site="https://markteekman.nl" ring="built-with-astro" />
     </div>
   </section>
   <div class="secret margin-128 top">
@@ -34,6 +36,7 @@ const currentYear = new Date().getFullYear()
 <style lang="scss">
   p {
     text-align: center;
+    margin-bottom: 1rem;
   }
 
   .secret {
@@ -41,7 +44,7 @@ const currentYear = new Date().getFullYear()
     display: grid;
     place-items: center;
     padding: 8rem 0 4rem;
-  
+
     button {
       position: absolute;
       display: inline-block;
