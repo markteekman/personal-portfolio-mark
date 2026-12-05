@@ -18,7 +18,11 @@ import PrimaryButton from "./PrimaryButton.astro";
     width: 100%;
     padding: 2rem;
     z-index: 5;
-    inset-block-start: 40px;
+    inset-block-start: 60px;
+
+    @media (min-width: 768px) {
+      inset-block-start: 40px;
+    }
   }
 
   div {
